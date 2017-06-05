@@ -101,6 +101,14 @@ Example output:
 
     Updating Packages [Done]
 
+You can pass in the `--self` flag to update Ether to the latest version:
+
+    ether update --self
+
+Example output:
+
+    Updating Ether [Done]
+
 ### Template
 
 Saves the current state of the project as a template that can be used later when creating a new project.
