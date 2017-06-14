@@ -67,14 +67,6 @@ Installing Dependancy [Done]
 📦  10 packages installed
 ```
 
-**Note:**
-
-The install command has a rather interesting method of getting the proper package. Because you can a package with the same name by different authors, Ether will run a search based on the argument you pass in and get the most stared result. If the name contains a slash (`/`), then the URL will created directly without a search like this:
-
-    https://github.com/<NAME>.git
-
-Note that this is case sensitive.
-
 Package.swift:
 
 ```
@@ -85,6 +77,14 @@ dependencies: [
     .Package(url: "https://github.com/vapor/vapor.git", Version(2,0,2)) <=== Added Package
 ]
 ```
+
+**Note:**
+
+The install command has a rather interesting method of getting the proper package. Because you can a package with the same name by different authors, Ether will run a search based on the argument you pass in and get the most stared result. If the name contains a slash (`/`), then the URL will created directly without a search like this:
+
+    https://github.com/<NAME>.git
+
+Note that this is case sensitive.
 
 ### Remove
 
