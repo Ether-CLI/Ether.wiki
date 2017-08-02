@@ -146,3 +146,21 @@ Sets all packages to their latest versions:
 Example output:
 
     Updating Package Versions [Done]
+
+### Version All
+
+Outputs the name of each package installed and its version
+
+   ether version all
+
+Example output:
+
+```
+Getting Package Data [Done]
+Bits: v1.0.0
+Console: v2.1.0
+Core: v2.0.2
+Debugging: v1.0.0
+JSON: v2.0.2
+Node: v2.0.4
+```
