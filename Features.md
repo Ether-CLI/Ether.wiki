@@ -63,7 +63,7 @@ Installs a package with its dependencies:
 Example output:
 
 ```
-Installing Dependancy [Done]
+Installing Dependency [Done]
 📦  10 packages installed
 ```
 
