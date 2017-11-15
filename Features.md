@@ -86,6 +86,17 @@ The install command has a rather interesting method of getting the proper packag
 
 Note that this is case sensitive.
 
+### Fix Install
+
+Fixes the install process when an error occurs during `install`
+
+    ether fix-install
+
+```
+This may take some time...
+Fixing Installation [Done]
+```
+
 ### Remove
 
 Removes the package and its dependencies from the project:
@@ -93,7 +104,7 @@ Removes the package and its dependencies from the project:
     ether remove <name>
  
 Example output:
-    
+
 ```
 Removing Dependency [Done]
 📦  2 packages removed
