@@ -92,6 +92,8 @@ Fixes the install process when an error occurs during `install`
 
     ether fix-install
 
+Example Output:
+
 ```
 This may take some time...
 Fixing Installation [Done]
